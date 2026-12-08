@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@source "../ViewingKeyInspector.tsx";
+@source "./main.tsx";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-brand: #147DF6;
+  --color-brand-hover: #0F62C0;
+  --color-brand-soft: #7DAFEB;
+}
